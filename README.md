@@ -3,7 +3,7 @@
 Адаптивний односторінковий сайт фотостудії «Aperture 16» (м. Львів), розроблений на чистому HTML5 та CSS3 без використання JavaScript.
 
 ## Живий сайт
-👉 [Відкрити сайт на GitHub Pages](https://YOUR_USERNAME.github.io/aperture-16/)
+👉 [Відкрити сайт на GitHub Pages](https://annwkti.github.io/Aperture-16-photostudio/)
 
 ## Реалізовано
 - Семантична HTML5-розмітка та векторний SVG-логотип
