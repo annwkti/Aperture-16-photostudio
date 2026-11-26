@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aperture 16 - Фотостудія</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="home">
+
+    <header class="header">
+        <div class="container header-inner" style="position: relative;">
+            <a href="#home" class="logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="#d493ad" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="14.31" y1="8" x2="20.05" y2="17.94"></line>
+                    <line x1="9.69" y1="8" x2="21.17" y2="8"></line>
+                    <line x1="7.38" y1="12" x2="13.12" y2="2.06"></line>
+                    <line x1="9.69" y1="16" x2="3.95" y2="6.06"></line>
+                    <line x1="14.31" y1="16" x2="2.83" y2="16"></line>
+                    <line x1="16.62" y1="12" x2="10.88" y2="21.94"></line>
+                </svg>
+                <span class="logo-text">
+                    <strong class="logo-title">APERTURE <span class="highlight">16</span></strong>
+                    <small>ФОТОСТУДІЯ</small>
+                </span>
+            </a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-checkbox" hidden>
+            <label for="menu-toggle" class="mobile-menu-btn" aria-label="Відкрити меню">☰</label>
+
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#home">Головна сторінка</a></li>
+                    <li><a href="#features">Переваги</a></li>
+                    <li><a href="#photozones">Фотозони</a></li>
+                    <li><a href="#about">Про нас</a></li>
+                    <li><a href="#pricing">Вартість</a></li>
+                    <li><a href="#booking">Бронювання</a></li>
+                    <li><a href="#contact">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-image">
+            <div class="container hero-image__inner">
+                <h1 class="hero-image__title">Фотостудія Aperture 16</h1>
+                <h2 class="hero-image__subtitle">Шукаєте ідеальне місце для втілення творчих задумів?</h2>
+                <p>Фотостудія Aperture 16 – це сучасний та затишний простір, створений для того, щоб кожна ваша ідея перетворилася на бездоганну фотографію. Ми поєднали стильний інтер'єр, топове світлове обладнання та надихаючу атмосферу, щоб ваш знімальний процес був максимально комфортним і продуктивним.</p>
+                <a class="btn btn--hero" href="#booking">Забронювати</a>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <ul class="container features-grid">
+                <li class="card feature-card">
+                    <span class="card__icon feature-icon" aria-hidden="true">💡</span>
+                    <h3 class="card__title">Професійне освітлення</h3>
+                    <p class="card__text">Обладнання преміумкласу для реалізації будь-яких творчих і комерційних завдань.</p>
+                </li>
+                <li class="card feature-card">
+                    <span class="card__icon feature-icon" aria-hidden="true">🛋️</span>
+                    <h3 class="card__title">Стильні локації</h3>
+                    <p class="card__text">Продумані знімальні зони, фактурні фони та великі вікна для зйомки з природним світлом.</p>
+                </li>
+                <li class="card feature-card">
+                    <span class="card__icon feature-icon" aria-hidden="true">♾️</span>
+                    <h3 class="card__title">Універсальність</h3>
+                    <p class="card__text">Простір ідеально підходить для портретних, сімейних, фешн-, лукбук- та предметних зйомок.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="photozones" class="photozones">
+            <div class="container">
+                <h2>Фотозони</h2>
+                <ul class="zones-grid">
+                    <li>
+                        <div class="zone-item">
+                            <img src="img/loft.jpg" alt="Індустріальний лофт" loading="lazy">
+                            <p>Індустріальний лофт</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="zone-item">
+                            <img src="img/boho.jpg" alt="Затишний бохо" loading="lazy">
+                            <p>Затишний бохо</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="zone-item">
+                            <img src="img/minimalism.jpg" alt="Світлий мінімалізм" loading="lazy">
+                            <p>Світлий мінімалізм</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="zone-item">
+                            <img src="img/classic.jpg" alt="Витончена класика" loading="lazy">
+                            <p>Витончена класика</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="zone-item">
+                            <img src="img/colors.jpg" alt="Кольорові фони" loading="lazy">
+                            <p>Кольорові фони</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="zone-item">
+                            <img src="img/bedroom.jpg" alt="Домашня спальня" loading="lazy">
+                            <p>Домашня спальня</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2>Про нашу фотостудію</h2>
+                <p>Наша фотостудія – це світлий та просторий творчий простір, де під одним дахом об'єднані 6 унікальних локацій. Це дозволяє відзняти абсолютно різний за стилем контент у межах одного бронювання.</p>
+                <p>Завдяки великим вікнам та високим стелям у нас чудове м'яке природне світло. Для вечірніх зйомок або складних завдань ми надаємо набір професійного студійного обладнання. Також ми подбали про ваш комфорт: у студії є обладнана гримерка на кілька місць, роздягальня та затишна зона очікування з кавою.</p>
+            </div>
+        </section>
+
+        <section id="plan" class="about" style="padding-top: 0;">
+            <div class="container">
+                <h2>План фотостудії</h2>
+                <img src="img/floor-plan.jpg" alt="План студії" class="floorplan-img" loading="lazy">
+
+                <div class="about-video-wrapper">
+                    <video class="about-video" src="video/studio-bg.mp4" poster="img/loft.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+                </div>
+            </div>
+        </section>
+
+        <!-- Модуль 06: UI-компонент — блок із трьох цінових пакетів -->
+        <section id="pricing" class="pricing">
+            <div class="container">
+                <h2 class="pricing__title">Вартість послуг</h2>
+                <p class="pricing__subtitle">Оренда студії (усі 6 локацій включено):</p>
+
+                <div class="pricing__grid">
+                    <article class="plan">
+                        <h3 class="plan__name">Будні дні (Пн-Пт)</h3>
+                        <p class="plan__price">800 <span>₴ / год</span></p>
+                        <ul class="plan__list">
+                            <li>Доступ до всіх 6 фотозон</li>
+                            <li>Базове студійне світло (імпульсне та постійне)</li>
+                            <li>Гримерка: перша година до зйомки — безкоштовно</li>
+                        </ul>
+                        <a class="btn btn--ghost plan__btn" href="#booking">Замовити</a>
+                    </article>
+
+                    <article class="plan plan--featured">
+                        <span class="plan__badge">Найпопулярніший</span>
+                        <h3 class="plan__name">Пакет «Знімальний день»</h3>
+                        <p class="plan__price">5500 <span>₴ / 8 год</span></p>
+                        <ul class="plan__list">
+                            <li>8 годин оренди в будь-який день тижня</li>
+                            <li>Доступ до всіх 6 локацій одночасно</li>
+                            <li>Базове студійне світло включено у вартість</li>
+                            <li>Гримерка, роздягальня та зона очікування з кавою</li>
+                        </ul>
+                        <a class="btn btn--accent plan__btn" href="#booking">Замовити</a>
+                    </article>
+
+                    <article class="plan">
+                        <h3 class="plan__name">Вихідні та свята (Сб-Нд)</h3>
+                        <p class="plan__price">1000 <span>₴ / год</span></p>
+                        <ul class="plan__list">
+                            <li>Доступ до всіх 6 фотозон</li>
+                            <li>Базове студійне світло (імпульсне та постійне)</li>
+                            <li>Гримерка: перша година до зйомки — безкоштовно</li>
+                        </ul>
+                        <a class="btn btn--ghost plan__btn" href="#booking">Замовити</a>
+                    </article>
+                </div>
+
+                <!-- Модуль 05: Семантична таблиця з додатковими послугами -->
+                <div class="extra-services">
+                    <h3 class="extra-services__title">Додаткові послуги</h3>
+                    <div class="table-wrap">
+                        <table class="price-table">
+                            <caption>Актуальний прайс на додаткові послуги та обладнання фотостудії Aperture 16</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Послуга</th>
+                                    <th scope="col">Умови надання</th>
+                                    <th scope="col">Вартість</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Гримерка</td>
+                                    <td>Перша година до початку зйомки — безкоштовно</td>
+                                    <td>150 грн / година</td>
+                                </tr>
+                                <tr>
+                                    <td>Базове студійне світло</td>
+                                    <td>Імпульсне та постійне світло</td>
+                                    <td>Включено у вартість</td>
+                                </tr>
+                                <tr>
+                                    <td>Спеціальне обладнання</td>
+                                    <td>Оренда дим-машини або спеціального RGB-світла</td>
+                                    <td>300 грн / година</td>
+                                </tr>
+                                <tr>
+                                    <td>Послуги штатного фотографа</td>
+                                    <td>Оренда студії оплачується окремо</td>
+                                    <td>від 1500 грн / година</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <aside class="pricing-notes">
+                    <p>*Мінімальний час бронювання студії – 1 година.</p>
+                    <p>**Бронювання здійснюється за передоплатою 50%.</p>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Модуль 05: Форма зворотного зв'язку та бронювання без JS -->
+        <section id="booking" class="booking">
+            <div class="container">
+                <h2>Забронювати студію</h2>
+                <p class="booking__subtitle">Залиште заявку, і ми підтвердимо бронювання протягом 15 хвилин у робочий час.</p>
+
+                <form class="form" action="#" method="post">
+                    <fieldset class="form__group">
+                        <legend class="form__legend">Ваші контакти</legend>
+
+                        <div class="form__row">
+                            <div class="form__control">
+                                <label class="form__label" for="client-name">Ім'я</label>
+                                <input class="form__field" type="text" id="client-name" name="name" placeholder="Анна" minlength="2" required>
+                            </div>
+
+                            <div class="form__control">
+                                <label class="form__label" for="client-phone">Телефон</label>
+                                <input class="form__field" type="tel" id="client-phone" name="phone"
+                                       placeholder="+380991234567"
+                                       pattern="\+?[0-9]{10,13}"
+                                       title="Введіть номер у форматі +380991234567"
+                                       required>
+                            </div>
+                        </div>
+
+                        <div class="form__row">
+                            <div class="form__control">
+                                <label class="form__label" for="client-email">Пошта</label>
+                                <input class="form__field" type="email" id="client-email" name="email" placeholder="example@gmail.com" required>
+                            </div>
+
+                            <div class="form__control">
+                                <label class="form__label" for="shoot-date">Бажана дата зйомки</label>
+                                <input class="form__field" type="date" id="shoot-date" name="date" required>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="form__group">
+                        <legend class="form__legend">Деталі зйомки</legend>
+
+                        <div class="form__control">
+                            <label class="form__label" for="tariff">Оберіть тариф</label>
+                            <select class="form__field" id="tariff" name="tariff">
+                                <option value="weekdays">Будні дні (Пн-Пт) — 800 грн / год</option>
+                                <option value="weekend">Вихідні та свята (Сб-Нд) — 1000 грн / год</option>
+                                <option value="full-day">Пакет «Знімальний день» (8 годин) — 5500 грн</option>
+                            </select>
+                        </div>
+
+                        <div class="form__control">
+                            <span class="form__label">Як з вами зв'язатися?</span>
+                            <div class="form__radios">
+                                <label class="form__choice" for="contact-call">
+                                    <input type="radio" id="contact-call" name="contact_method" value="call" checked>
+                                    <span>Подзвонити</span>
+                                </label>
+                                <label class="form__choice" for="contact-tg">
+                                    <input type="radio" id="contact-tg" name="contact_method" value="telegram">
+                                    <span>Написати в Telegram</span>
+                                </label>
+                                <label class="form__choice" for="contact-viber">
+                                    <input type="radio" id="contact-viber" name="contact_method" value="viber">
+                                    <span>Написати у Viber</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form__control">
+                            <label class="form__label" for="client-note">Коментар або побажання</label>
+                            <textarea class="form__field form__textarea" id="client-note" name="note" rows="4" maxlength="500" placeholder="Наприклад: потрібна гримерка за годину до зйомки та RGB-світло"></textarea>
+                        </div>
+
+                        <label class="form__choice form__agree" for="agree">
+                            <input type="checkbox" id="agree" name="agree" required>
+                            <span>Погоджуюсь на обробку персональних даних</span>
+                        </label>
+                    </fieldset>
+
+                    <button class="btn btn--primary form__submit" type="submit">Надіслати заявку</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer">
+        <address class="container footer-content">
+            <section class="footer-col">
+                <p>Адреса: м. Львів, вул. Світлова, 42, 3-й поверх</p>
+                <p>Телефон: +380 (99) 123-45-67<br>(Telegram, Viber)</p>
+                <p>Email: aperture16@info.com.ua</p>
+            </section>
+            <section class="footer-col right">
+                <p>Instagram: @aperture16_studio</p>
+                <p>Графік роботи: щодня з 09:00 до 21:00<br>(за попереднім записом)</p>
+            </section>
+        </address>
+    </footer>
+
+</body>
+</html>
