@@ -707,7 +707,15 @@ label:focus-visible {
         cursor: pointer;
         font-size: 1.8rem;
     }
+    
+.menu-checkbox:checked ~ .mobile-menu-btn {
+    font-size: 0;
+  }
 
+  .menu-checkbox:checked ~ .mobile-menu-btn::after {
+    content: "✕";
+    font-size: 1.8rem;
+  }
     .zones-grid {
         grid-template-columns: repeat(2, 1fr);
     }
