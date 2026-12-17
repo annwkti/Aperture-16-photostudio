@@ -805,6 +805,7 @@ label:focus-visible {
 .btn--hero {
     animation: fade-up 0.5s ease-out 0.3s both;
 }
+
 @keyframes pulse-glow {
   0%, 100% {
     box-shadow: 0 0 15px rgba(165, 102, 139, 0.3);
